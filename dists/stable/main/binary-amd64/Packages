@@ -27,3 +27,32 @@ Filename: pool/main/e/epgcast/epgcast_1.2.2_amd64.deb
 Size: 7525060
 MD5sum: ca3a440098f402a26773ad4df65eae57
 SHA256: 305d7a057947408d8996c2b2081d13b79a93ba9592dc6c0262df8221c6e476ab
+
+Package: epgcast
+Version: 1.3.0
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: EpgCast <churkin.vitaliy@mail.ru>
+Installed-Size: 17828
+Description: Телепрограмма для цифрового ТВ.
+ Загружает XMLTV и отдаёт таблицы DVB SI (EIT, NIT, TDT/TOT) по UDP
+ на модуляторы и мультиплексоры. Настройка через веб-админку.
+Filename: pool/main/e/epgcast/epgcast_1.3.0_amd64.deb
+Size: 7573458
+MD5sum: 7312bc6a779a4352874f7687c679e1be
+SHA256: 4dc09ef3f2d93cbba877526184901ab98ffce351e0215c1bdc7a27bca401d614
+
+Package: headcast-noc
+Version: 1.3.0
+Section: net
+Priority: optional
+Architecture: amd64
+Maintainer: EpgCast <churkin.vitaliy@mail.ru>
+Installed-Size: 16120
+Description: Пульт HeadCast — мониторинг телевизионных потоков MPEG-TS.
+ Приём UDP/RTP, контроль ошибок, каталог телеканалов, аварии и история.
+Filename: pool/main/h/headcast-noc/headcast-noc_1.3.0_amd64.deb
+Size: 6862924
+MD5sum: f50cdf6b33bd2e02dbcfbf84145d945e
+SHA256: 9a129d66ffebe97219f5d9c1f4390c934a426b0ddaea914523e41cc98d1d6146
