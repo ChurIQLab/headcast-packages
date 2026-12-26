@@ -43,6 +43,21 @@ Size: 7036778
 MD5sum: 147fa4768465190c88d79683d080d2b2
 SHA256: 9d7860116e31d04712e53725f079c911f4ced46581d5dad66eaaadee1d6c5675
 
+Package: epgcast
+Version: 1.3.1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: EpgCast <churkin.vitaliy@mail.ru>
+Installed-Size: 16868
+Description: Телепрограмма для цифрового ТВ.
+ Загружает XMLTV и отдаёт таблицы DVB SI (EIT, NIT, TDT/TOT) по UDP
+ на модуляторы и мультиплексоры. Настройка через веб-админку.
+Filename: pool/main/e/epgcast/epgcast_1.3.1_arm64.deb
+Size: 7036794
+MD5sum: 0785b15acf25d01c6eea059df1420749
+SHA256: 2ded17f4fe29a572c63c3125b0ec4381577598e2093967255f59ad7fb31ba633
+
 Package: headcast-noc
 Version: 1.3.0
 Section: net
@@ -56,3 +71,17 @@ Filename: pool/main/h/headcast-noc/headcast-noc_1.3.0_arm64.deb
 Size: 6385098
 MD5sum: 9bea8ecc00dd4927840533ac65ad9085
 SHA256: 9eeff29d4f5b735373aaf891c75e4dbe1a26a673473cdf4a1a992a658a180a0f
+
+Package: headcast-noc
+Version: 1.3.1
+Section: net
+Priority: optional
+Architecture: arm64
+Maintainer: EpgCast <churkin.vitaliy@mail.ru>
+Installed-Size: 15268
+Description: Пульт HeadCast — мониторинг телевизионных потоков MPEG-TS.
+ Приём UDP/RTP, контроль ошибок, каталог телеканалов, аварии и история.
+Filename: pool/main/h/headcast-noc/headcast-noc_1.3.1_arm64.deb
+Size: 6385834
+MD5sum: 4064e0bd273d5825c38ce0d84720e18c
+SHA256: acc83a2150f0f90cf4a2833e5989fbdb2273cdaf66f14a915f6ef9d742070d46

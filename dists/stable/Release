@@ -2,11 +2,11 @@ Origin: EpgCast
 Label: EpgCast
 Suite: stable
 Codename: stable
-Date: Fri, 25 Dec 2026 12:19:14 UTC
+Date: Sat, 26 Dec 2026 21:23:23 UTC
 Architectures: amd64 arm64
 Components: main
 SHA256:
- 043c0eb2b085e983400ee7daa4e7aed1aa8026bb6b1eaba2675aa5c57c373cde 2420 main/binary-amd64/Packages
- 7121c8e8457303fdb48ca08f4ac7d9892f6809985a7032907dbecee577fb32ce 2420 main/binary-arm64/Packages
- 88ac4131c35ea8ea4a120e5498f2f4ef4a89fa02f6134aebe5c89ac05cfa8176 926 main/binary-arm64/Packages.gz
- af6fe4e89ab27990828d6530beb014df7dc73120bb24163f77afec09cfb5d7a1 923 main/binary-amd64/Packages.gz
+ 2795424b7bb5738b733ea2a8af818f1de6dc7dc50054d3deab543b8dd138cac0 1086 main/binary-arm64/Packages.gz
+ 461798ac8156dae128382c6b4b22753d57cbadb6ea4fc4d969814b6efb220afb 1088 main/binary-amd64/Packages.gz
+ 63baa92a8eca287258c71f724006fae4ee75f06ca9d2501c4b892bba66f73d04 3615 main/binary-arm64/Packages
+ d7d91927c6e6934df8e3f8ebabf8cf157dbe7a4c2d80d4baf01de8266f0bf14f 3615 main/binary-amd64/Packages
