@@ -16,7 +16,9 @@ Debian 12 и совместимых систем. Исходного кода в
 3. Следуйте [инструкции установки и обновления](docs/INSTALL.md).
 4. Откройте админку, смените первый пароль и выполните настройку по встроенной справке.
 
-Репозиторий APT: `https://churiqlab.github.io/headcast-packages`.
+[Сайт репозитория APT](https://churiqlab.github.io/headcast-packages/) содержит ссылки
+на эти инструкции и сведения о подключении. Базовый адрес для APT:
+`https://churiqlab.github.io/headcast-packages`.
 Отпечаток ключа: `0086E6DD3EF0FA2C0F9F69C21FD0D6FAF5F6D202`.
 
 [Действия для старых установок](docs/migrations/README.md) ·

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HeadCast: пакеты EpgCast и Пульта, установка и подключение репозитория APT.">
+  <title>HeadCast — пакеты и установка</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.6; }
+    body { max-width: 56rem; margin: auto; padding: 2rem 1rem; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2rem; }
+    a { color: #1762b8; text-underline-offset: .15em; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .65rem; border-bottom: 1px solid #888; text-align: left; vertical-align: top; }
+    pre { padding: 1rem; border: 1px solid #888; border-radius: .3rem; overflow-x: auto; }
+    code { font-size: .95em; }
+    .table-scroll { overflow-x: auto; }
+    footer { margin-top: 3rem; border-top: 1px solid #888; padding-top: 1rem; }
+    @media (prefers-color-scheme: dark) { a { color: #8abfff; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HeadCast</h1>
+    <p>Программы для телевизионной станции: EpgCast и Пульт мониторинга потоков.
+      Здесь размещён общий репозиторий APT для Debian 12 и совместимых систем.</p>
+  </header>
+  <main>
+    <section aria-labelledby="components">
+      <h2 id="components">Выберите компонент</h2>
+      <div class="table-scroll">
+        <table>
+          <caption>Программы HeadCast</caption>
+          <thead><tr><th scope="col">Программа</th><th scope="col">Назначение</th><th scope="col">Пакет Debian</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">EpgCast</th><td>Телепрограмма XMLTV и передача таблиц DVB на модуляторы</td><td><code>epgcast</code></td></tr>
+            <tr><th scope="row">Пульт</th><td>Мониторинг UDP/RTP MPEG-TS, ошибки, аварии и история</td><td><code>headcast-noc</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Программы устанавливаются независимо на одной машине или разных.
+        Общий номер выпуска не требует одновременного обновления обоих компонентов.</p>
+    </section>
+    <section aria-labelledby="installation">
+      <h2 id="installation">Установка и настройка</h2>
+      <ol>
+        <li><a href="https://github.com/ChurIQLab/headcast-packages/releases/latest">Откройте последний выпуск</a>
+          и выберите компонент и архитектуру: <code>.deb</code> для Linux amd64/arm64
+          или <code>.exe</code> для Windows amd64.</li>
+        <li>Следуйте <a href="https://github.com/ChurIQLab/headcast-packages/blob/main/docs/INSTALL.md">инструкции установки и обновления</a>.</li>
+        <li>Войдите в админку, смените первый пароль и выполните настройку по встроенной справке.</li>
+      </ol>
+      <p>Инструкции открываются на GitHub:</p>
+      <ul>
+        <li><a href="https://github.com/ChurIQLab/headcast-packages/blob/main/docs/INSTALL.md#подключение-общего-apt">Подключение общего APT</a></li>
+        <li><a href="https://github.com/ChurIQLab/headcast-packages/blob/main/docs/INSTALL.md#резервные-копии-и-восстановление">Резервные копии и восстановление</a></li>
+        <li><a href="https://github.com/ChurIQLab/headcast-packages/blob/main/docs/RECOVERY.md">Если рабочая база удалена или заменена</a></li>
+        <li><a href="https://github.com/ChurIQLab/headcast-packages/blob/main/docs/migrations/README.md">Действия для старых установок</a></li>
+      </ul>
+    </section>
+    <section aria-labelledby="apt">
+      <h2 id="apt">Репозиторий APT</h2>
+      <p>Базовый адрес: <code>https://churiqlab.github.io/headcast-packages</code>.</p>
+      <p>Запись источника после установки действующего ключа:</p>
+      <pre><code>deb [signed-by=/usr/share/keyrings/epgcast-archive-keyring.gpg] https://churiqlab.github.io/headcast-packages stable main</code></pre>
+      <p>Отпечаток ключа: <code>0086E6DD3EF0FA2C0F9F69C21FD0D6FAF5F6D202</code>.
+        Порядок получения ключа и подключения описан в инструкции установки.</p>
+    </section>
+  </main>
+  <footer>
+    <a href="https://github.com/ChurIQLab/headcast-packages">Репозиторий пакетов и документации</a>
+  </footer>
+</body>
+</html>

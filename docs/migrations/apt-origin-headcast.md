@@ -16,9 +16,9 @@
 
    ```sh
    sudo apt-get --allow-releaseinfo-change-origin \
-  --allow-releaseinfo-change-label \
-  -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/epgcast.list \
-  -o Dir::Etc::sourceparts=- update
+     --allow-releaseinfo-change-label \
+     -o Dir::Etc::sourcelist=/etc/apt/sources.list.d/epgcast.list \
+     -o Dir::Etc::sourceparts=- update
    ```
 
    Два флага разрешают изменение только `Origin` и `Label`. Параметр `sourcelist`

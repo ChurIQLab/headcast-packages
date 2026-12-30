@@ -247,6 +247,7 @@ sudo systemctl start noc
 Админки используют порты 8080 и 8082. Первоначальные пароли находятся в
 `C:\ProgramData\EpgCast\admin-password.txt` и
 `C:\ProgramData\HeadCast\NOC\noc-admin-password.txt`.
+
 ### Обновить программу Windows
 
 1. В настройках работающей программы скачайте резервную копию и сохраните прежний exe для отката.
